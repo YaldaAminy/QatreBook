@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | QatreBook</title>
+  <link rel="icon" href="images/logo.jfif" type="image/x-icon" />
+
+  <!--style-->
+<link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+</head>
+
+<body>
+  <!-- ===== Header / Navbar ===== -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">
+          <i class="fa-solid fa-droplet text-primary"></i> QatreBook
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+            <li class="nav-item"><a class="nav-link text-danger" href="login.html">Logout</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== Main Content ===== -->
+  <main class="container py-5">
+    <section class="text-center mb-5">
+      <h1 class="fw-bold">Contact Us</h1>
+      <p class="lead">We’d love to hear from you — whether you’re a reader, author, or collaborator.</p>
+      <hr class="w-50 mx-auto">
+    </section>
+
+    <div class="row g-5">
+      <!-- Contact Form -->
+      <div class="col-md-6">
+        <h2 class="text-primary mb-3"><i class="fa-solid fa-envelope"></i> Send a Message</h2>
+        <form id="contact-form" novalidate>
+          <div class="mb-3">
+            <label for="name" class="form-label">Full Name</label>
+            <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary px-4">Send Message</button>
+        </form>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-md-6">
+        <h2 class="text-primary mb-3"><i class="fa-solid fa-location-dot"></i> Get in Touch</h2>
+        <ul class="list-unstyled">
+          <li class="mb-2"><i class="fa-solid fa-envelope text-primary me-2"></i> info@qatrebook.com</li>
+          <li class="mb-2"><i class="fa-solid fa-phone text-primary me-2"></i> +93 700 123 456</li>
+          <li class="mb-2"><i class="fa-solid fa-map-marker-alt text-primary me-2"></i> Kabul, Afghanistan</li>
+        </ul>
+
+        <div class="mt-4">
+          <h5 class="fw-bold mb-3">Follow Us</h5>
+          <a href="#" class="text-secondary mx-2"><i class="fab fa-facebook fa-lg"></i></a>
+          <a href="#" class="text-secondary mx-2"><i class="fab fa-instagram fa-lg"></i></a>
+          <a href="#" class="text-secondary mx-2"><i class="fab fa-twitter fa-lg"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Persian Section -->
+    <section class="mt-5" dir="rtl" lang="fa">
+      <h2 class="text-primary mb-3"><i class="fa-solid fa-comments"></i> تماس با ما</h2>
+      <p>
+        اگر نویسنده، خواننده یا علاقه‌مند به ادبیات افغانستان هستید، خوشحال می‌شویم از شما بشنویم.
+        لطفاً از فرم بالا برای ارسال پیام خود استفاده کنید یا از طریق ایمیل و شبکه‌های اجتماعی با ما در تماس باشید.
+      </p>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="bg-light text-center py-4 mt-5 border-top">
+    <p class="mb-0">&copy; 2025 QatreBook | All Rights Reserved</p>
+    <div class="mt-2">
+      <a href="#" class="text-secondary mx-2"><i class="fab fa-facebook"></i></a>
+      <a href="#" class="text-secondary mx-2"><i class="fab fa-instagram"></i></a>
+      <a href="#" class="text-secondary mx-2"><i class="fab fa-twitter"></i></a>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+  <!-- Your JavaScript -->
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
+
+</body>
+</html>

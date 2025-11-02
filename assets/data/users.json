@@ -1,0 +1,22 @@
+{
+  "carouselBooks": [
+    {
+      "title": "Dancing in Musqu",
+      "author": "Hamira Qadri",
+      "description": "Discover an inspiring journey.",
+      "image": "assets/images/carousel1.jfif"
+    },
+    {
+      "title": "Tali Girls",
+      "author": "Siamak Heravi",
+      "description": "Explore vibrant stories and characters.",
+      "image": "assets/images/carousel2.jfif"
+    },
+    {
+      "title": "Letter from an Afghan Woman",
+      "author": "Khadijeh Heidari",
+      "description": "Real stories from real women.",
+      "image": "assets/images/carousel3.jfif"
+    }
+  ]
+}
